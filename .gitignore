@@ -1,0 +1,9 @@
+cat > .gitignore <<'EOF'
+config/settings.ini
+.env
+venv/
+__pycache__/
+*.pyc
+*.db
+logs/*.log
+EOF
